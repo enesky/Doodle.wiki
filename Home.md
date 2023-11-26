@@ -1,3 +1,3 @@
-Welcome to the Doodle wiki!
+# Welcome to the Doodle wiki!
 
-[Roadmap](https://github.com/enesky/Doodle/wiki/Roadmap)
+###  [Roadmap](https://github.com/enesky/Doodle/wiki/Roadmap)
